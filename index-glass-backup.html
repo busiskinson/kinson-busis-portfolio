@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05060f">
+  <meta name="description" content="Kinson Busis — Computer Science student at BISU Candijay Campus, exploring software development and practical digital solutions.">
+  <title>Kinson Busis | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo-k.svg?v=3" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=9">
+  <script src="js/script.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="splash" aria-hidden="true"><p><span>Learn.</span> <span>Build.</span> <span>Improve<i>.</i></span></p></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <!-- fixed tech backdrop behind every glass panel: drifting light orbs + fine grid -->
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span><span class="grid-lines"></span></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Kinson Busis home"><img class="brand-mark" src="images/logo-k.svg?v=3" alt="" width="34" height="34"><span class="brand-text">KINSON<span>BUSIS</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Work</a>
+        <a class="nav-link" href="#journey">Journey</a>
+        <a class="nav-cta" href="#contact">Contact <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <span class="nav-edition">Portfolio ’26</span>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO + ABOUT: the stage pins while you scroll; the portrait slides left and brings About in behind it -->
+    <div class="stage" id="stage">
+      <span class="stage-anchor" id="about" aria-hidden="true"></span>
+      <div class="pin">
+        <div class="aurora" aria-hidden="true">
+          <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+              <filter id="glow-soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+              <linearGradient id="wave" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".4" stop-color="#22D3EE"/><stop offset=".75" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity=".1"/></linearGradient>
+            </defs>
+            <path class="wave wave-soft" d="M-100 560 C 250 380, 520 760, 860 520 S 1300 300, 1560 470" stroke="url(#wave)" filter="url(#glow-soft)"/>
+            <path class="wave wave-a" d="M-100 560 C 250 380, 520 760, 860 520 S 1300 300, 1560 470" stroke="url(#wave)" filter="url(#glow)"/>
+            <path class="wave wave-line" d="M-100 560 C 250 380, 520 760, 860 520 S 1300 300, 1560 470" stroke="url(#wave)"/>
+            <path class="wave wave-b" d="M-100 760 C 300 640, 640 900, 980 720 S 1340 600, 1560 690" stroke="url(#wave)" filter="url(#glow)"/>
+            <path class="wave wave-line thin" d="M-100 760 C 300 640, 640 900, 980 720 S 1340 600, 1560 690" stroke="url(#wave)"/>
+          </svg>
+        </div>
+
+        <section class="hero container" id="home" aria-labelledby="hero-title">
+          <div class="intro">
+            <p class="eyebrow mask-in" style="--d:0">Computer Science · Student Developer</p>
+            <h1 class="hero-title mask-in" id="hero-title" style="--d:1">Kinson <em>Busis.</em></h1>
+            <p class="hero-lead mask-in" style="--d:2">A Computer Science student at BISU Candijay Campus, building practical digital solutions across web, mobile, and desktop.</p>
+            <div class="hero-actions mask-in" style="--d:3">
+              <a class="button button-primary" href="#projects">Discover my work <span class="arrow" aria-hidden="true"></span></a>
+              <a class="button button-ghost" href="#contact">Get in touch</a>
+            </div>
+          </div>
+
+          <figure class="photo">
+            <div class="photo-panel" aria-hidden="true"><span class="hud hud-tl"></span><span class="hud hud-tr"></span><span class="hud hud-bl"></span><span class="hud hud-br"></span></div>
+            <picture>
+              <source srcset="images/kinson-busis-cutout.webp?v=2" type="image/webp">
+              <img class="photo-img" src="images/kinson-busis-cutout.png?v=2" alt="Kinson Busis wearing a black suit, white shirt, and dark tie" width="720" height="781" fetchpriority="high">
+            </picture>
+            <figcaption class="photo-badge"><span class="status-dot"></span> Open to opportunities</figcaption>
+          </figure>
+
+          <section class="about" aria-labelledby="about-title">
+            <p class="eyebrow"><span class="section-num">01</span> About</p>
+            <h2 class="about-title" id="about-title">Learning today. <em>Building for tomorrow.</em></h2>
+            <p class="about-lead">I'm Kinson Busis, a Computer Science student at Bohol Island State University — Candijay Campus.</p>
+            <p class="about-text">I'm interested in programming, software development, and problem-solving — discovering how technology can make everyday tasks easier. I'm still growing as a developer, and I believe consistent practice, curiosity, and thoughtful problem-solving are what move the journey forward.</p>
+            <div class="principles">
+              <div><h3>Curiosity first</h3><p>Exploring how things work under the hood.</p></div>
+              <div><h3>Learn by building</h3><p>Turning lessons into real projects.</p></div>
+              <div><h3>Improve daily</h3><p>Small, steady steps forward.</p></div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-num">02</span>
+          <p class="eyebrow">Toolkit</p>
+        </header>
+        <div class="split-head">
+          <h2 class="section-title" data-reveal>Technologies I'm <em>working with.</em></h2>
+          <p class="section-intro" data-reveal>Tools I've worked with or am learning as I continue developing my skills.</p>
+        </div>
+        <div class="skills-grid" data-stagger>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="" width="36" height="36" loading="lazy"><h3>HTML5</h3><p>Web structure</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" width="36" height="36" loading="lazy"><h3>CSS3</h3><p>Layout &amp; styling</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" width="36" height="36" loading="lazy"><h3>JavaScript</h3><p>Web interactions</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt="" width="36" height="36" loading="lazy"><h3>Dart</h3><p>App development</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="" width="36" height="36" loading="lazy"><h3>Flutter</h3><p>Cross-platform UI</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" alt="" width="36" height="36" loading="lazy"><h3>Firebase</h3><p>Backend services</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" width="36" height="36" loading="lazy"><h3>Python</h3><p>Desktop &amp; scripting</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" width="36" height="36" loading="lazy"><h3>Git &amp; GitHub</h3><p>Version control</p></article>
+          <article class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" width="36" height="36" loading="lazy"><h3>VS Code</h3><p>Development environment</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-num">03</span>
+          <p class="eyebrow">Selected work</p>
+        </header>
+        <div class="split-head">
+          <h2 class="section-title" data-reveal>Projects with <em>purpose.</em></h2>
+          <p class="section-intro" data-reveal>A selection of projects I've been working on as I learn, experiment, and build.</p>
+        </div>
+
+        <div class="projects-grid" data-stagger>
+          <article class="project-card project-featured">
+            <div class="project-media"><img src="images/bisu-feedback-system-preview.jpg" alt="BISU Candijay Feedback System administration portal screenshot" loading="lazy"><span class="media-hint">Preview <span class="arrow" aria-hidden="true"></span></span></div>
+            <div class="project-body">
+              <p class="project-meta"><span>01</span> Academic project · Feedback management</p>
+              <h3>BISU Candijay Feedback System</h3>
+              <p>A feedback management application for BISU Candijay Campus, designed around collecting and managing service feedback to support review and reporting workflows.</p>
+              <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
+              <div class="project-links"><a href="#" class="placeholder-link" data-project="BISU Candijay Feedback System" data-kind="Live Demo">Live demo <span class="arrow" aria-hidden="true"></span></a><a href="#" class="placeholder-link" data-project="BISU Candijay Feedback System" data-kind="Source Code">Source code <span class="arrow" aria-hidden="true"></span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media media-code">
+              <div class="code-window">
+                <div class="code-bar"><i></i><i></i><i></i><span>text_scan.py</span></div>
+                <pre><code><span class="ln">1</span> scan_document(text)
+<span class="ln">2</span> <b>matched_terms</b> = recognizer.scan()
+<span class="ln">3</span> <em>if</em> matched_terms:
+<span class="ln">4</span>     generate_report()</code></pre>
+                <p class="code-ok">Scan complete · Report ready</p>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span>02</span> Python desktop app</p>
+              <h3>Gender-Neutral Language Recognizer</h3>
+              <p>A Python desktop application that scans text and documents for selected gender-neutral language terms, highlights matches, and generates a report.</p>
+              <ul class="tags" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>Document parsing</li></ul>
+              <div class="project-links"><a href="#" class="placeholder-link" data-project="Gender-Neutral Language Recognizer" data-kind="Live Demo">Live demo <span class="arrow" aria-hidden="true"></span></a><a href="#" class="placeholder-link" data-project="Gender-Neutral Language Recognizer" data-kind="Source Code">Source code <span class="arrow" aria-hidden="true"></span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media"><img src="images/american-roadhouse-preview.jpg" alt="American Roadhouse Hotel and Restaurant website homepage screenshot" loading="lazy"><span class="media-hint">Preview <span class="arrow" aria-hidden="true"></span></span></div>
+            <div class="project-body">
+              <p class="project-meta"><span>03</span> Hospitality website</p>
+              <h3>American Roadhouse Website</h3>
+              <p>A website for American Roadhouse Hotel and Restaurant, presenting its hospitality offerings through a warm, modern, photo-led design.</p>
+              <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links"><a href="#" class="placeholder-link" data-project="American Roadhouse Website" data-kind="Live Demo">Live demo <span class="arrow" aria-hidden="true"></span></a><a href="#" class="placeholder-link" data-project="American Roadhouse Website" data-kind="Source Code">Source code <span class="arrow" aria-hidden="true"></span></a></div>
+            </div>
+          </article>
+
+          <article class="project-card project-featured project-reverse">
+            <div class="project-media media-brand">
+              <div class="brand-preview"><span class="eyebrow">Personal brand</span><strong>Kinson <em>Busis.</em></strong><span class="mini-pill">Discover my work</span></div>
+            </div>
+            <div class="project-body">
+              <p class="project-meta"><span>04</span> Personal portfolio</p>
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive personal website that introduces me, showcases my projects, and shares my learning journey with a frosted-glass, cyan-to-violet tech identity.</p>
+              <ul class="tags" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>Vanilla JS</li></ul>
+              <div class="project-links"><a href="#home">Live demo <span class="arrow" aria-hidden="true"></span></a><a href="#" class="placeholder-link" data-project="Personal Portfolio Website" data-kind="Source Code">Source code <span class="arrow" aria-hidden="true"></span></a></div>
+            </div>
+          </article>
+        </div>
+        <p class="footnote" data-reveal><span>Note</span> Demo and repository links marked as placeholders need your real URLs before publishing.</p>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-num">04</span>
+          <p class="eyebrow">The process</p>
+        </header>
+        <div class="journey-grid">
+          <div class="journey-intro">
+            <h2 class="section-title" data-reveal>My learning <em>journey.</em></h2>
+            <p class="section-intro" data-reveal>Building a strong foundation and growing through hands-on practice.</p>
+          </div>
+          <ol class="timeline" data-stagger>
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-label">Foundation</p>
+              <h3>Studying Computer Science</h3>
+              <p>Developing my understanding of computing, programming concepts, and problem-solving at BISU Candijay Campus.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-label">Practice</p>
+              <h3>Learning through projects</h3>
+              <p>Applying what I learn through web projects, a feedback management application, and a Python desktop tool.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-label">In progress</p>
+              <h3>Keep learning. Keep improving.</h3>
+              <p>Exploring tools and techniques, improving code quality, and building practical digital solutions one step at a time.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="aurora aurora-contact" aria-hidden="true">
+        <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
+          <path class="wave wave-a" d="M-100 420 C 300 260, 620 560, 980 380 S 1340 240, 1560 330" stroke="url(#wave)" filter="url(#glow)"/>
+          <path class="wave wave-line" d="M-100 420 C 300 260, 620 560, 980 380 S 1340 240, 1560 330" stroke="url(#wave)"/>
+        </svg>
+      </div>
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-num">05</span>
+          <p class="eyebrow">Contact</p>
+        </header>
+        <div class="contact-cta" data-reveal>
+          <h2 class="contact-title">Let's create something <em>meaningful.</em></h2>
+          <a class="button button-primary" href="mailto:kinsonbusis@gmail.com?subject=Portfolio%20Contact">Email me directly <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-details" data-stagger>
+            <p class="contact-intro">Have a question, an idea, or an opportunity to connect? Feel free to reach out.</p>
+            <div class="contact-row"><span>Email</span><a href="mailto:kinsonbusis@gmail.com">kinsonbusis@gmail.com</a></div>
+            <div class="contact-row"><span>School</span><b>BISU Candijay Campus</b></div>
+            <div class="contact-row"><span>Location</span><b>Bohol, Philippines</b></div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate data-reveal>
+            <div class="form-row">
+              <label for="name">Your name<input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required></label>
+              <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            </div>
+            <label for="subject">Subject<input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required></label>
+            <label for="message">Message<textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea></label>
+            <p class="form-note">This form opens your email app with a prepared draft. It does not send anything automatically.</p>
+            <button class="button button-primary" type="submit">Prepare email draft <span class="arrow" aria-hidden="true"></span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="Kinson Busis, back to top"><img class="brand-mark" src="images/logo-k.svg?v=3" alt="" width="34" height="34"><span class="brand-text">KINSON<span>BUSIS</span></span></a>
+      <p>Learning, building, and improving — one project at a time.</p>
+      <a class="back-top" href="#top">Back to top <span class="arrow arrow-up" aria-hidden="true"></span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="current-year">2026</span> Kinson Busis. All rights reserved.</span>
+      <span>Built with HTML · CSS · JavaScript</span>
+    </div>
+  </footer>
+
+  <a class="cue" href="#about" aria-label="Scroll to About"><span class="cue-label">Scroll</span><span class="cue-line" aria-hidden="true"></span></a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
